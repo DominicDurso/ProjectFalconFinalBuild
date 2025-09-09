@@ -9,6 +9,7 @@ class DataManager {
     static let shared = DataManager()
 
     var globalData: String = ""
+    var cycleDay: Int = 0
 
     private init() { }
 }

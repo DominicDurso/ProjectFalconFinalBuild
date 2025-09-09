@@ -11,51 +11,80 @@ import SharedScheduleLogic
 
 struct Provider: TimelineProvider {
     func placeholder(in context: Context) -> SimpleEntry {
-        SimpleEntry(date: Date(), scheduleText: "Loading...")
+        SimpleEntry(date: Date(), scheduleText: "Loading...", dayOfWeek: "")
     }
 
     func getSnapshot(in context: Context, completion: @escaping (SimpleEntry) -> ()) {
-        let today = Date()
-        let scheduleString = Self.getScheduleString(for: today)
-        let entry = SimpleEntry(date: today, scheduleText: scheduleString)
+        let now = Date()
+        let calendar = Calendar.current
+        let hour = calendar.component(.hour, from: now)
+        let weekday = calendar.component(.weekday, from: now)
+        var effectiveDate = now
+        if hour >= 16 || weekday == 1 || weekday == 7 {
+            if let next = StaticSchedule.getNextSchoolDate(after: now) {
+                effectiveDate = next
+            }
+        }
+        let scheduleString = Self.getScheduleString(for: effectiveDate)
+        let formatter = DateFormatter()
+        formatter.dateFormat = "yyyy-MM-dd"
+        let nowString = formatter.string(from: now)
+        let effectiveString = formatter.string(from: effectiveDate)
+
+        let dayOfWeek: String
+        if nowString == effectiveString {
+            dayOfWeek = "Today's"
+        } else {
+            formatter.dateFormat = "EEEE"
+            dayOfWeek = formatter.string(from: effectiveDate)
+        }
+        let entry = SimpleEntry(date: effectiveDate, scheduleText: scheduleString, dayOfWeek: dayOfWeek)
         completion(entry)
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<Entry>) -> ()) {
-        let currentDate = Date()
-        let scheduleString = Self.getScheduleString(for: currentDate)
-        let entry = SimpleEntry(date: currentDate, scheduleText: scheduleString)
-        let nextUpdate = Calendar.current.date(byAdding: .hour, value: 1, to: currentDate)!
+        let now = Date()
+        let calendar = Calendar.current
+        let hour = calendar.component(.hour, from: now)
+        let weekday = calendar.component(.weekday, from: now)
+        var effectiveDate = now
+        if hour >= 16 || weekday == 1 || weekday == 7 {
+            if let next = StaticSchedule.getNextSchoolDate(after: now) {
+                effectiveDate = next
+            }
+        }
+        let scheduleString = Self.getScheduleString(for: effectiveDate)
+        let formatter = DateFormatter()
+        formatter.dateFormat = "yyyy-MM-dd"
+        let nowString = formatter.string(from: now)
+        let effectiveString = formatter.string(from: effectiveDate)
+
+        let dayOfWeek: String
+        if nowString == effectiveString {
+            dayOfWeek = "Today's"
+        } else {
+            formatter.dateFormat = "EEEE"
+            dayOfWeek = formatter.string(from: effectiveDate)
+        }
+        let entry = SimpleEntry(date: effectiveDate, scheduleText: scheduleString, dayOfWeek: dayOfWeek)
+        let nextUpdate = Calendar.current.date(byAdding: .hour, value: 1, to: now)!
         let timeline = Timeline(entries: [entry], policy: .after(nextUpdate))
         completion(timeline)
     }
 
     private static func getScheduleString(for date: Date) -> String {
-        guard
-            StaticSchedule.isNoSchoolDay(date) == false,
-            let cycleDay = StaticSchedule.cycleDay(for: date),
-            let scheduleType = StaticSchedule.scheduleType(for: date),
-            let slots = StaticSchedule.schedule(for: scheduleType)
-        else {
-            return "No schedule found"
+        guard let cycleDay = StaticSchedule.cycleDay(for: date) else {
+            return "No schedule today"
         }
-
-        let periodOrder = CycleDays.match(day: cycleDay).getPeriods()
-        guard periodOrder.count == slots.count else {
-            return "Schedule mismatch"
-        }
-
-        let formatted = zip(periodOrder, slots).map { label, slot in
-            return "\(label): \(slot.startTime)–\(slot.endTime)"
-        }
-
-        return formatted.joined(separator: "\n")
+        let cycle = CycleDays.match(day: cycleDay)
+        return cycle.getPeriods().joined()
     }
 }
 
 struct SimpleEntry: TimelineEntry {
     let date: Date
     let scheduleText: String
+    let dayOfWeek: String
 }
 
 struct ScheduleWidgetEntryView: View {
@@ -66,13 +95,16 @@ struct ScheduleWidgetEntryView: View {
         switch family {
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 2) {
-                Text("Today's Periods:")
-                    .font(.body)
-                    .bold()
-                Text(entry.scheduleText)
+                Text("\(entry.dayOfWeek)'s Schedule:")
                     .font(.caption2)
-                    .lineLimit(5)
+                    .foregroundColor(.white)
+                Text(entry.scheduleText)
+                    .font(.system(size: 28, weight: .bold))
+                    .monospaced()
+                    .foregroundColor(.white)
+                    .lineLimit(1)
             }
+            .padding(.top, 4)
         default:
             Text("Unsupported")
         }
@@ -102,5 +134,5 @@ struct ScheduleWidget: Widget {
 #Preview(as: .accessoryRectangular) {
     ScheduleWidget()
 } timeline: {
-    SimpleEntry(date: .now, scheduleText: "A: 8:15–9:15\nB: 9:25–10:25")
+    SimpleEntry(date: .now, scheduleText: "A: 8:15–9:15\nB: 9:25–10:25", dayOfWeek: "Monday")
 }

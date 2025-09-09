@@ -35,8 +35,6 @@ class LaunchController: UIViewController {
             webScraper?.scrapeData(from: url)
         }
         
-        
-        
         let barTime = 5.0 // in Seconds
         
         for x in 0..<100{
@@ -48,8 +46,6 @@ class LaunchController: UIViewController {
         DispatchQueue.main.asyncAfter(deadline: .now() + barTime + 0.5) {
             self.performSegue(withIdentifier: "Transition", sender: self)
         }
-
-        
     }
     
     

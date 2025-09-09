@@ -26,22 +26,22 @@ public enum TimeFrame {
         let weekday = Calendar.current.component(.weekday, from: Date())
         
         switch weekday {
-        case 2: 
+        case 2:
             // Tuesday
             return .TUES(type: "Normal Schedule", times: [815, 925, 1035, 1145, 1255])
-        case 3: 
+        case 3:
             // Wednesday
             return .WED(type: "Late Start Schedule", times: [930, 1035, 1140, 1245, 1350])
-        case 4: 
+        case 4:
             // Thursday
             return .THURS(type: "Dress Uniform Schedule", times: [800, 900, 1000, 1100, 1200])
-        case 5: 
+        case 5:
             // Friday
             return .FRI(type: "Normal Schedule", times: [815, 925, 1035, 1145, 1255])
-        case 6: 
+        case 6:
             // Monday
             return .MON(type: "Normal Schedule", times: [815, 925, 1035, 1145, 1255])
-        default: 
+        default:
             return nil
         }
     }

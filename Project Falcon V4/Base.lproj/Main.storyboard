@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Tb8-im-p8a">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Tb8-im-p8a">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
         <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
@@ -29,7 +29,6 @@
                     <connections>
                         <segue destination="23J-LI-zlN" kind="relationship" relationship="viewControllers" id="jcF-PA-buX"/>
                         <segue destination="W6m-Yv-dPQ" kind="relationship" relationship="viewControllers" id="ZEL-8E-cHg"/>
-                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="viewControllers" id="VI7-h9-E3R"/>
                         <segue destination="kzB-Da-8Q2" kind="relationship" relationship="viewControllers" id="L09-5j-m1P"/>
                     </connections>
                 </tabBarController>
@@ -37,87 +36,6 @@
                 <swipeGestureRecognizer direction="right" id="9wh-gQ-qxM" userLabel="DiningSwiper"/>
             </objects>
             <point key="canvasLocation" x="-240" y="646"/>
-        </scene>
-        <!--Community-->
-        <scene sceneID="tne-QT-ifu">
-            <objects>
-                <viewController id="BYZ-38-t0r" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Shadow.png" translatesAutoresizingMaskIntoConstraints="NO" id="b50-XW-Bds">
-                                <rect key="frame" x="-34.666666666666657" y="544" width="462.33333333333326" height="308"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="462" id="LcR-kb-G49"/>
-                                    <constraint firstAttribute="height" constant="308" id="QTE-Ms-152"/>
-                                    <constraint firstAttribute="width" secondItem="b50-XW-Bds" secondAttribute="height" multiplier="3:2" id="UQ0-Qe-Zug"/>
-                                </constraints>
-                            </imageView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="UnderConstruction.jpeg" translatesAutoresizingMaskIntoConstraints="NO" id="qYw-im-ODl">
-                                <rect key="frame" x="-34.666666666666657" y="238" width="462.33333333333326" height="376"/>
-                            </imageView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ShadowUpsideDown.png" translatesAutoresizingMaskIntoConstraints="NO" id="F4Y-VU-gcg">
-                                <rect key="frame" x="-34.666666666666657" y="-127" width="462.33333333333326" height="308"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="462" id="FYW-p8-bqG"/>
-                                    <constraint firstAttribute="height" constant="308" id="Zwd-hc-8f4"/>
-                                    <constraint firstAttribute="width" secondItem="F4Y-VU-gcg" secondAttribute="height" multiplier="3:2" id="f6z-VK-YiF"/>
-                                </constraints>
-                            </imageView>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DsX-6r-ZSI">
-                                <rect key="frame" x="29" y="-1" width="255" height="56"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="255" id="gzp-rb-rhv"/>
-                                    <constraint firstAttribute="height" constant="56" id="ntg-kB-TTO"/>
-                                    <constraint firstAttribute="width" secondItem="DsX-6r-ZSI" secondAttribute="height" multiplier="255:56" id="zk9-aQ-N2u"/>
-                                </constraints>
-                                <attributedString key="attributedText">
-                                    <fragment content="Community">
-                                        <attributes>
-                                            <font key="NSFont" size="48" name="TrebuchetMS-Bold"/>
-                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
-                                        </attributes>
-                                    </fragment>
-                                </attributedString>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NhK-9A-btK">
-                                <rect key="frame" x="32" y="599" width="329" height="42"/>
-                                <attributedString key="attributedText">
-                                    <fragment content="Under Construction">
-                                        <attributes>
-                                            <font key="NSFont" size="36" name="TrebuchetMS-Bold"/>
-                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
-                                        </attributes>
-                                    </fragment>
-                                </attributedString>
-                                <nil key="highlightedColor"/>
-                            </label>
-                        </subviews>
-                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
-                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
-                        <constraints>
-                            <constraint firstItem="DsX-6r-ZSI" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="29" id="4ez-UH-8Op"/>
-                            <constraint firstItem="b50-XW-Bds" firstAttribute="centerX" secondItem="NhK-9A-btK" secondAttribute="centerX" id="8Xj-XQ-oPB"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="DsX-6r-ZSI" secondAttribute="trailing" symbolic="YES" id="8dI-kK-8rq"/>
-                            <constraint firstItem="qYw-im-ODl" firstAttribute="top" secondItem="F4Y-VU-gcg" secondAttribute="bottom" constant="57" id="De4-kM-cvA"/>
-                            <constraint firstItem="DsX-6r-ZSI" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="-1" id="OVB-Ir-IoJ"/>
-                            <constraint firstItem="b50-XW-Bds" firstAttribute="trailing" secondItem="qYw-im-ODl" secondAttribute="trailing" id="QGO-1Q-tSW"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="NhK-9A-btK" secondAttribute="bottom" constant="162" id="TQx-qb-hDc"/>
-                            <constraint firstItem="b50-XW-Bds" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="XzA-5q-J0f"/>
-                            <constraint firstItem="b50-XW-Bds" firstAttribute="leading" secondItem="qYw-im-ODl" secondAttribute="leading" id="crf-8j-cMy"/>
-                            <constraint firstItem="qYw-im-ODl" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="eOs-4Q-PXb"/>
-                            <constraint firstItem="b50-XW-Bds" firstAttribute="leading" secondItem="F4Y-VU-gcg" secondAttribute="leading" id="h2z-aF-6bb"/>
-                            <constraint firstAttribute="bottom" secondItem="b50-XW-Bds" secondAttribute="bottom" id="rI5-iw-JxC"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="qYw-im-ODl" secondAttribute="bottom" constant="189" id="x0x-Lq-koK"/>
-                        </constraints>
-                    </view>
-                    <tabBarItem key="tabBarItem" title="Community" image="CommunityIcon23px.png" id="1lE-3k-OP8"/>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="424" y="1401"/>
         </scene>
         <!--Dining-->
         <scene sceneID="Ncz-gW-rX2">
@@ -127,21 +45,15 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2El-xD-VUm">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dining" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2El-xD-VUm">
                                 <rect key="frame" x="29" y="-1" width="166" height="56"/>
                                 <constraints>
                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="166" id="Sza-1Y-Ndd"/>
                                     <constraint firstAttribute="height" constant="56" id="WBC-gQ-nQl"/>
                                     <constraint firstAttribute="width" secondItem="2El-xD-VUm" secondAttribute="height" multiplier="83:28" id="hSM-Bu-9NJ"/>
                                 </constraints>
-                                <attributedString key="attributedText">
-                                    <fragment content="Dining">
-                                        <attributes>
-                                            <font key="NSFont" size="48" name="TrebuchetMS-Bold"/>
-                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
-                                        </attributes>
-                                    </fragment>
-                                </attributedString>
+                                <fontDescription key="fontDescription" name="TrebuchetMS-Bold" family="Trebuchet MS" pointSize="48"/>
+                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Shadow.png" translatesAutoresizingMaskIntoConstraints="NO" id="7bg-Lz-Vwq">
@@ -177,22 +89,16 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="LRp-aQ-3Dn" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1259" y="1401"/>
+            <point key="canvasLocation" x="433" y="1401"/>
         </scene>
         <!--Events-->
         <scene sceneID="hwy-cU-OuX">
             <objects>
-                <viewController id="W6m-Yv-dPQ" customClass="EventControllerIII" customModule="Project_Falcon_V4" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="W6m-Yv-dPQ" customClass="EventsViewController" customModule="Project_Falcon_V4" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="E3v-rK-9LG">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Shadow.png" translatesAutoresizingMaskIntoConstraints="NO" id="kdJ-dJ-pJd">
-                                <rect key="frame" x="-20" y="578" width="462" height="308"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="308" id="bfg-zD-raD"/>
-                                </constraints>
-                            </imageView>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ShadowUpsideDown.png" translatesAutoresizingMaskIntoConstraints="NO" id="6rY-YY-wuz">
                                 <rect key="frame" x="-34.666666666666657" y="-93" width="462.33333333333326" height="308"/>
                                 <constraints>
@@ -203,19 +109,13 @@
                                 <rect key="frame" x="16" y="117" width="361" height="618"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <nil key="textColor"/>
+                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LYX-V8-oXs">
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Events" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LYX-V8-oXs">
                                 <rect key="frame" x="31" y="0.0" width="166" height="56"/>
-                                <attributedString key="attributedText">
-                                    <fragment content="Events">
-                                        <attributes>
-                                            <font key="NSFont" size="48" name="TrebuchetMS-Bold"/>
-                                            <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
-                                        </attributes>
-                                    </fragment>
-                                </attributedString>
+                                <fontDescription key="fontDescription" name="TrebuchetMS-Bold" family="Trebuchet MS" pointSize="48"/>
+                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
@@ -226,18 +126,11 @@
                             <constraint firstItem="6rY-YY-wuz" firstAttribute="centerX" secondItem="E3v-rK-9LG" secondAttribute="centerX" id="6ac-Hs-YlB"/>
                             <constraint firstItem="6rY-YY-wuz" firstAttribute="top" secondItem="E3v-rK-9LG" secondAttribute="top" constant="-93" id="URf-8I-KCy"/>
                             <constraint firstItem="K4j-a9-uMc" firstAttribute="trailing" secondItem="LYX-V8-oXs" secondAttribute="trailing" constant="196" id="WQD-qK-xTl"/>
-                            <constraint firstItem="K4j-a9-uMc" firstAttribute="bottom" secondItem="kdJ-dJ-pJd" secondAttribute="bottom" constant="-83" id="XRw-Ax-j9k"/>
                             <constraint firstItem="LYX-V8-oXs" firstAttribute="leading" secondItem="K4j-a9-uMc" secondAttribute="leading" constant="31" id="f0s-kl-e9E"/>
-                            <constraint firstAttribute="bottom" secondItem="kdJ-dJ-pJd" secondAttribute="bottom" id="lZg-Uf-PBD"/>
-                            <constraint firstAttribute="trailingMargin" secondItem="kdJ-dJ-pJd" secondAttribute="trailing" constant="-65" id="onM-vX-c6K"/>
                             <constraint firstItem="LYX-V8-oXs" firstAttribute="top" secondItem="K4j-a9-uMc" secondAttribute="top" id="siw-eM-neN"/>
-                            <constraint firstItem="kdJ-dJ-pJd" firstAttribute="leading" secondItem="E3v-rK-9LG" secondAttribute="leadingMargin" constant="-36" id="wj0-rY-cF1"/>
                         </constraints>
                     </view>
                     <tabBarItem key="tabBarItem" title="Events" image="Events icon23px.png" id="xgr-Xp-8F4"/>
-                    <connections>
-                        <outlet property="eLab" destination="g7d-7Y-D8I" id="d7C-Ud-xLJ"/>
-                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="qWX-oe-Ylp" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
@@ -251,16 +144,16 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Home" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LFf-FH-P2c">
-                                <rect key="frame" x="29" y="-1" width="166" height="55"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Home" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LFf-FH-P2c">
+                                <rect key="frame" x="-20" y="-1" width="166" height="145"/>
                                 <color key="tintColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <constraints>
                                     <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="166" id="0Ma-wk-42k"/>
                                     <constraint firstAttribute="width" secondItem="LFf-FH-P2c" secondAttribute="height" multiplier="166:55" id="DOy-bR-4sN"/>
                                     <constraint firstAttribute="height" constant="55" id="K1H-lC-rHP"/>
                                 </constraints>
-                                <fontDescription key="fontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="49"/>
-                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <fontDescription key="fontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="36"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <color key="highlightedColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                             </label>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Shadow.png" translatesAutoresizingMaskIntoConstraints="NO" id="PUp-45-eSL">
@@ -271,44 +164,13 @@
                                     <constraint firstAttribute="width" secondItem="PUp-45-eSL" secondAttribute="height" multiplier="3:2" id="o7S-hD-I14"/>
                                 </constraints>
                             </imageView>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ShadowUpsideDown.png" translatesAutoresizingMaskIntoConstraints="NO" id="jVA-CI-DAw">
-                                <rect key="frame" x="-34.666666666666657" y="-93" width="462.33333333333326" height="308"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" image="ShadowUpsideDown.png" translatesAutoresizingMaskIntoConstraints="NO" id="jVA-CI-DAw">
+                                <rect key="frame" x="-35" y="-105" width="462.33333333333326" height="308"/>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="462" id="rKH-8u-3uc"/>
                                     <constraint firstAttribute="width" secondItem="jVA-CI-DAw" secondAttribute="height" multiplier="3:2" id="tdc-kd-J4a"/>
                                     <constraint firstAttribute="height" constant="308" id="xbA-E5-N4v"/>
                                 </constraints>
-                            </imageView>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" restorationIdentifier="scheduleLabel" text="Day Type" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pH2-Bw-3Dd" userLabel="scheduleLabel">
-                                <rect key="frame" x="100" y="62" width="193" height="20"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Day Description" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xQc-QB-a9d">
-                                <rect key="frame" x="11" y="223" width="366" height="65"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Date" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ej9-ix-Rex">
-                                <rect key="frame" x="114" y="58" width="160" height="15"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
-                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Periods" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n8Q-aO-BLz">
-                                <rect key="frame" x="16" y="155" width="361" height="100"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="53"/>
-                                <color key="textColor" red="0.05882352591" green="0.1725490093" blue="0.32549020649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="APP ICON 1024px.png" translatesAutoresizingMaskIntoConstraints="NO" id="hyT-Gt-xry">
-                                <rect key="frame" x="11" y="323" width="370" height="339"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="03y-10-UVe"/>
@@ -318,26 +180,17 @@
                             <constraint firstAttribute="bottom" secondItem="PUp-45-eSL" secondAttribute="bottom" id="1DB-Q3-Bx3"/>
                             <constraint firstItem="jVA-CI-DAw" firstAttribute="centerX" secondItem="45X-T2-UtK" secondAttribute="centerX" id="6f1-eL-puK"/>
                             <constraint firstItem="LFf-FH-P2c" firstAttribute="leading" secondItem="03y-10-UVe" secondAttribute="leading" constant="29" id="Adi-a8-wGF"/>
-                            <constraint firstItem="pH2-Bw-3Dd" firstAttribute="top" secondItem="LFf-FH-P2c" secondAttribute="bottom" constant="8" symbolic="YES" id="K31-i5-QuD"/>
                             <constraint firstItem="jVA-CI-DAw" firstAttribute="top" secondItem="45X-T2-UtK" secondAttribute="top" constant="-93" id="KWt-GV-sJ6"/>
-                            <constraint firstItem="pH2-Bw-3Dd" firstAttribute="centerX" secondItem="jVA-CI-DAw" secondAttribute="centerX" id="SuE-wM-PpJ"/>
                             <constraint firstItem="PUp-45-eSL" firstAttribute="leading" secondItem="45X-T2-UtK" secondAttribute="leadingMargin" constant="-29" id="gH9-6y-Ojs"/>
                             <constraint firstItem="LFf-FH-P2c" firstAttribute="top" secondItem="45X-T2-UtK" secondAttribute="topMargin" constant="-1" id="lRj-H5-eiy"/>
-                            <constraint firstItem="pH2-Bw-3Dd" firstAttribute="leading" secondItem="03y-10-UVe" secondAttribute="leading" constant="100" id="s91-T1-51t"/>
                             <constraint firstItem="03y-10-UVe" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="LFf-FH-P2c" secondAttribute="trailing" symbolic="YES" id="xfV-KA-rZX"/>
                         </constraints>
                     </view>
                     <tabBarItem key="tabBarItem" title="Home" image="homescreen icon filled 23px.png" id="vyq-In-y3G"/>
-                    <connections>
-                        <outlet property="dateLabel" destination="Ej9-ix-Rex" id="Fca-79-q0q"/>
-                        <outlet property="descLabel" destination="xQc-QB-a9d" id="d1Q-Hq-Kcb"/>
-                        <outlet property="lab" destination="pH2-Bw-3Dd" id="a46-0r-mJn"/>
-                        <outlet property="periods" destination="n8Q-aO-BLz" id="Dbq-ML-yN9"/>
-                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="c6m-Qf-wPa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-1269.4656488549617" y="1400"/>
+            <point key="canvasLocation" x="-1196.1832061068701" y="1400"/>
         </scene>
         <!--Launch Controller-->
         <scene sceneID="Azh-Cg-xxq">
@@ -357,7 +210,7 @@
                             </progressView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="UGl-4U-oqH"/>
-                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                     </view>
                     <connections>
                         <outlet property="progressbar" destination="gUm-uc-vGz" id="Lq3-4I-opq"/>
@@ -370,14 +223,11 @@
         </scene>
     </scenes>
     <resources>
-        <image name="APP ICON 1024px.png" width="384" height="384"/>
-        <image name="CommunityIcon23px.png" width="5.5199999809265137" height="5.5199999809265137"/>
         <image name="DiningIcon23px.png" width="5.5199999809265137" height="5.5199999809265137"/>
         <image name="Events icon23px.png" width="11.5" height="11.5"/>
         <image name="Screenshot 2024-09-03 at 11.19.43 AM.png" width="267" height="265"/>
         <image name="Shadow.png" width="614.4000244140625" height="345.60000610351562"/>
         <image name="ShadowUpsideDown.png" width="614.4000244140625" height="345.60000610351562"/>
-        <image name="UnderConstruction.jpeg" width="980" height="980"/>
         <image name="black.jpeg" width="640" height="480"/>
         <image name="homescreen icon filled 23px.png" width="8.625" height="8.625"/>
         <namedColor name="AccentColor">

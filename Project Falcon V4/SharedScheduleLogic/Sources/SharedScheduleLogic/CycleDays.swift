@@ -5,7 +5,7 @@
 //  Created by Frank Ratmiroff on 10/8/24.
 //
 
-enum CycleDays{
+public enum CycleDays{
     
     case CD1(day: Int)
     case CD2(day: Int)
@@ -16,7 +16,7 @@ enum CycleDays{
     case CD7(day: Int)
     case NOCD
     
-    static func match(day: Int) -> CycleDays {
+    public static func match(day: Int) -> CycleDays {
         switch day {
         case 1: return .CD1(day: 1)
         case 2: return .CD2(day: 2)
@@ -28,7 +28,7 @@ enum CycleDays{
         default: return .NOCD
         }
     }
-    func getCycleDay() -> Int{
+    public func getCycleDay() -> Int{
         switch self {
         case .CD1: return 1
         case .CD2: return 2
@@ -41,7 +41,7 @@ enum CycleDays{
         }
     }
     
-    func getPeriods() -> [String] {
+    public func getPeriods() -> [String] {
         switch self {
         case .CD1: return ["A", "B", "C", "D", "E"]
         case .CD2: return ["F", "G", "A", "B", "C"]
